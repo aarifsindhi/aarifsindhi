@@ -34,7 +34,7 @@ Built a machine learning project using Python, Pandas and Scikit-learn to predic
 ## 📫 Connect with me
 
 LinkedIn:
-https://linkedin.com/in/aarif-sindhi
+linkedin.com/in/aarifsindhi
 
 Email:
 aarifsindhi977@gmail.com
