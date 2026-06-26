@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi, I'm Mohammad Aarif Sindhi 👋
 
-<!--
-**aarifsindhi/aarifsindhi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Computer Science Engineering Student (MLSU, Udaipur)
 
-Here are some ideas to get you started:
+I'm an aspiring Data Analyst passionate about transforming raw data into meaningful insights using Excel, Google Sheets and Python.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Skills
+
+- Microsoft Excel
+- Google Sheets
+- Python
+- Pandas
+- Data Cleaning
+- Data Analysis
+- Reporting Automation
+- Git & GitHub
+
+## 📂 Featured Projects
+
+### 📊 Semi-Automated Data Processing Workflow
+Developed a workflow in Google Sheets and Excel for cleaning, transforming and organizing raw datasets.
+
+### 🎓 Student Performance Analysis
+Built a machine learning project using Python, Pandas and Scikit-learn to predict student performance with 96.5% accuracy.
+
+## 📜 Certifications
+
+- Data Science Training – Internshala
+- Cisco Introduction to Cybersecurity
+- Simplilearn Data Science Foundation
+- Deloitte Data Analytics Virtual Experience
+- PwC Cyber Security Virtual Experience
+
+## 📫 Connect with me
+
+LinkedIn:
+https://linkedin.com/in/aarif-sindhi
+
+Email:
+aarifsindhi977@gmail.com
